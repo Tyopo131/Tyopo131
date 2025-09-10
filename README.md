@@ -14,7 +14,7 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
-🔭 I’m currently working on WAY too many projects.
+🔭 I’m currently working on a game for which I have to first develop the game engine.
 
 😄 Pronouns: he/him
 
